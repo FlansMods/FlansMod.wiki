@@ -1,6 +1,6 @@
 Gun files are .txt files placed in the /guns/ folder of a content pack. Here is an example of a gun file:
 
-`Name M1 Carbine
+Name M1 Carbine
 
 ShortName kem1carbine
 
@@ -40,7 +40,7 @@ DeployedModel None
 
 BulletSpeed 5
 
-//pouch = 58`
+//pouch = 58
 
 
 
@@ -49,6 +49,8 @@ BulletSpeed 5
 
 
 Here are the fields used in gun files.
+
+**//'**:  A comment. This is not parsed by Java, so you can use this to put notes in your files.
 
 **Name**:  The displayed name of a gun.
 
