@@ -19,7 +19,7 @@ Class File
 
 GUI Texture
 
-[Gun File](https://github.com/FlansMods/FlansMod.wiki.git)
+[Gun File](https://github.com/FlansMods/FlansMod/wiki/Gun-File)
 
 Model
 
