@@ -23,6 +23,8 @@ GUI Texture
 
 Model
 
+Plane File
+
 Skin File
 
 Sound File
