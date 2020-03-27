@@ -14,8 +14,12 @@ You need:
 
 `XYZ` usually encodes the Minecraft and FlansMod versions, `[Name]` is the name of the Content-Pack
 
+### Unofficial Content Packs
+
+There are many content packs available that are not created and not supported by the FlansMod development team. These are, in general, compatible as long as the Minecraft is the same. You will find many on the official [FlansMod website](https://www.flansmod.com/)
+
 ## Installing FlansMod
-After downloading all of the mentioned files, follow these steps.
+After downloading all of the mentioned files, follow these steps:
 1. Put the FlansMod-jar into the `mods` folder. Do not put anything else into the `mods` folder.
 2. Start Minecraft
 3. Close Minecraft
