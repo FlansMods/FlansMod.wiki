@@ -5,6 +5,9 @@ You can follow this tutorial, just make sure to use the latest (including beta) 
 
 [Installing FlansMod](https://github.com/FlansMods/FlansMod/wiki/Installing-FlansMod)
 
+Additionally we currently only support these Minecraft versions:
+- 1.12.2
+
 ## General Guidelines
 * Search existing issues. Often someone already had the issue and a solution has been found or we are already working on a fix
 * Follow the template. The template massively helps us to help you, so please use it. If you modify and/or ignore it, we may not be able to help you in any way, shape or form.
