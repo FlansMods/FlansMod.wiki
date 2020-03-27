@@ -25,7 +25,7 @@ If you want current behavior changed, or you want the see something new added, t
 If something doesn't work, doesn't work as expected or somehow else differs from normal game play or previous
 versions, this is the right section.
 
-Please try to replicated the bug with the lowest amount of mods installed as possible.
+Please try to replicated the bug with the lowest amount of mods installed as possible, as it might just be caused by another mod and is completely unrelated with FlansMod
 
 [Get started with a bug report](https://github.com/FlansMods/FlansMod/issues/new?assignees=&labels=bug&template=bug_report.md&title=)
 
