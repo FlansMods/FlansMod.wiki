@@ -41,4 +41,4 @@ We will not help you with crash reports just pasted into form, as it is very har
 [Get started with a crash report](https://github.com/FlansMods/FlansMod/issues/new?assignees=&labels=crash&template=crash_report.md&title=)
 
 ## Other Issues
-If you have other issues, try to use the Bug report template as best as possible. Issues not following any template will generally be closed without reason, as it is near impossible to manage these kinds of issues.
+If you have other issues, try to use the Bug report template as complete as possible. Issues not following any template will generally be closed without reason, as it is near impossible to manage these kinds of issues.
