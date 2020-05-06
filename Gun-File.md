@@ -1,52 +1,28 @@
 Gun files are .txt files placed in the /guns/ folder of a content pack. Here is an example of a gun file:
 
+```
 Name M1 Carbine
-
 ShortName kem1carbine
-
 Ammo kem1carbineammo
-
 Icon kem1carbine
-
 Colour 255 255 255
-
 ItemID 26513
-
 ReloadTime 70
-
 Recoil 4
-
 Damage 8
-
 Accuracy 3
-
 ShootDelay 2
-
 ShootSound kem1carbineshoot
-
 ReloadSound kem1carbinereload
-
 Mode SemiAuto
-
 Scope kem1carbine
-
 ZoomLevel 1.5
-
 DistortSound false
-
 Deployable False
-
 DeployedModel None
-
 BulletSpeed 5
-
 //pouch = 58
-
-
-
-***
-
-
+```
 
 Here are the fields used in gun files.
 
