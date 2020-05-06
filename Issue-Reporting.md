@@ -1,11 +1,11 @@
 # Issue Reporting
 
 If you encounter any issue of any sort, first take these steps:
-- make sure you are using the latest version.
+- Make sure you are using the latest version.
 You can follow this tutorial, just make sure to use the latest (including beta) version:
 [Installing FlansMod](https://github.com/FlansMods/FlansMod/wiki/Installing-FlansMod)
-- take a look at the [compatibility list](https://github.com/FlansMods/FlansMod/wiki/1.12.2-Mods-compatibility-list). It contains know issues and fixes to them
-- we currently only support these Minecraft versions for issue reports on GitHub:
+- Take a look at the [compatibility list](https://github.com/FlansMods/FlansMod/wiki/1.12.2-Mods-compatibility-list). It contains know issues and fixes to them
+- We currently only support these Minecraft versions for issue reports on GitHub:
   * 1.12.2
 
 ## General Guidelines
