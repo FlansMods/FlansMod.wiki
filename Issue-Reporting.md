@@ -1,7 +1,7 @@
 # Issue Reporting
 
 If you encounter any issue of any sort, first take these steps:
-- **Ensure you are using the latest version**.
+- **Ensure you are using the [latest version](https://github.com/FlansMods/FlansMod/releases)**.
 You can follow this tutorial, just make sure to use the latest (**including beta**) version:
 [Installing FlansMod](https://github.com/FlansMods/FlansMod/wiki/Installing-FlansMod)
 - Take a look at the [compatibility list](https://github.com/FlansMods/FlansMod/wiki/1.12.2-Mods-compatibility-list). It contains know issues and fixes to them.
